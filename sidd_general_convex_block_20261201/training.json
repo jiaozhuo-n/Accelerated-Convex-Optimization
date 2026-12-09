@@ -1,0 +1,54 @@
+{
+  "seed": 20261130,
+  "initial": -4.093250123250574,
+  "best": -5.59431517776508,
+  "best_update": 40,
+  "updates": 120,
+  "training_seconds": 15.987230400089175,
+  "train_names": [
+    "astronaut",
+    "retina",
+    "hubble_deep_field",
+    "horse"
+  ],
+  "val_names": [
+    "camera",
+    "page"
+  ],
+  "train_examples": 12,
+  "val_examples": 4,
+  "parameters": 1798,
+  "checkpoint_sha256": "87c332dbf2c0b0f01f8544d75ff00fdf9fd2bd5a1b7e6581e1d15edb16345141",
+  "history": [
+    {
+      "update": 20,
+      "score": -5.200586133636123,
+      "seconds": 2.8838581000454724
+    },
+    {
+      "update": 40,
+      "score": -5.59431517776508,
+      "seconds": 5.318519399967045
+    },
+    {
+      "update": 60,
+      "score": -5.240085189835504,
+      "seconds": 8.035642500035465
+    },
+    {
+      "update": 80,
+      "score": -5.216098827363588,
+      "seconds": 10.456789300078526
+    },
+    {
+      "update": 100,
+      "score": -5.326378887523297,
+      "seconds": 13.06891080015339
+    },
+    {
+      "update": 120,
+      "score": -5.4304460868020055,
+      "seconds": 15.97194950003177
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "seed": 20261129,
+  "initial": -5.091184839156744,
+  "best": -5.611267135771939,
+  "best_update": 160,
+  "training_seconds": 24.649812000105157,
+  "train_names": [
+    "astronaut",
+    "retina",
+    "hubble_deep_field",
+    "horse"
+  ],
+  "val_names": [
+    "camera",
+    "page"
+  ],
+  "train_examples": 24,
+  "val_examples": 4,
+  "parameters": 1798,
+  "photo_archive": "iteration_learning_20261125/*_512_problem.npz, clean arrays only",
+  "history": [
+    {
+      "update": 20,
+      "score": -5.1918215357564765,
+      "seconds": 2.6996893000323325
+    },
+    {
+      "update": 40,
+      "score": -5.238263252361094,
+      "seconds": 5.806051400024444
+    },
+    {
+      "update": 60,
+      "score": -5.22812277479648,
+      "seconds": 9.12229900015518
+    },
+    {
+      "update": 80,
+      "score": -5.323347003363606,
+      "seconds": 12.12047790014185
+    },
+    {
+      "update": 100,
+      "score": -5.3445166853610235,
+      "seconds": 15.609401700086892
+    },
+    {
+      "update": 120,
+      "score": -5.489344951366324,
+      "seconds": 18.524207700043917
+    },
+    {
+      "update": 140,
+      "score": -5.523478419069656,
+      "seconds": 21.835352200083435
+    },
+    {
+      "update": 160,
+      "score": -5.611267135771939,
+      "seconds": 24.642834600061178
+    }
+  ]
+}

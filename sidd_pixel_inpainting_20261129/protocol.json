@@ -1,0 +1,76 @@
+{
+  "dataset": "SIDD full-resolution clean sRGB",
+  "captures": [
+    "0010_001_S6_00800_00350_3200_N",
+    "0035_002_GP_00800_00350_3200_N",
+    "0055_003_N6_00800_01000_5500_N",
+    "0075_004_N6_00800_00080_3200_L",
+    "0096_005_N6_01600_01000_3200_L",
+    "0120_006_N6_01600_00400_3200_L",
+    "0144_007_N6_01600_01600_4400_N",
+    "0169_008_N6_00800_00400_4400_L",
+    "0193_009_IP_00800_02000_3200_N",
+    "0199_010_GP_00800_01600_5500_N"
+  ],
+  "size": 1792,
+  "border": 32,
+  "seeds": 20261129,
+  "missing_modes": [
+    "random",
+    "block"
+  ],
+  "pattern_block": 16,
+  "fraction_observed": 0.2,
+  "lambda_observed": 1.1,
+  "smoothness": 0.25,
+  "ridge": 0.01,
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    10,
+    20,
+    40
+  ],
+  "thresholds": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "case_cap": 160,
+  "split": {
+    "delta": 1.0,
+    "gamma": 0.8,
+    "depth": 2,
+    "weak": true,
+    "sigma": 0.9999,
+    "prediction_tau": 20.0,
+    "clock_grid": 17,
+    "max_tau": 40.0,
+    "regularization": 1e-08
+  },
+  "learned_policy": {
+    "cutoff": 50,
+    "period": 1
+  },
+  "train": [
+    "astronaut",
+    "retina",
+    "hubble_deep_field",
+    "horse"
+  ],
+  "validation": [
+    "camera",
+    "page"
+  ],
+  "training_updates": 160,
+  "primary_cases": [
+    "01_block",
+    "06_random",
+    "09_block"
+  ],
+  "primary_budget": 5
+}

@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-11-18 before the first test instance",
+  "validation_images": ["brick", "text"],
+  "validation_seed": 180001,
+  "validation_blur": 1.8,
+  "validation_size": 256,
+  "selection_basis": "The weak-certificate version with gamma scale 0.8 had the lowest mean relative runtime among the final optimized candidates on brick and text. Full-vector Anderson memory was retained; a deterministic stride sketch performed poorly and was rejected using validation data only.",
+  "candidate": {
+    "delta": 1.0,
+    "gamma": 0.8,
+    "depth": 2,
+    "weak": true,
+    "sigma": 0.9999,
+    "prediction_tau": 20.0,
+    "clock_grid": 17,
+    "max_tau": 40.0,
+    "regularization": 1e-8
+  },
+  "no_test_image_reselection": true
+}
